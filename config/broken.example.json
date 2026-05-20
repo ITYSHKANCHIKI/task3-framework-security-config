@@ -1,0 +1,26 @@
+{
+  "mode": "production",
+  "host": "127.0.0.1",
+  "port": 70000,
+  "trustedOrigins": [
+    "*",
+    "http://localhost:5173/path-is-not-allowed"
+  ],
+  "logLevel": "debug",
+  "rateLimits": {
+    "global": {
+      "windowMs": 0,
+      "max": -1
+    },
+    "routes": {
+      "GET /items": {
+        "windowMs": 60000,
+        "max": 0
+      },
+      "POST /items": {
+        "windowMs": 60000,
+        "max": 100
+      }
+    }
+  }
+}

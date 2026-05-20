@@ -1,0 +1,12 @@
+services:
+  task3-training:
+    build: .
+    command: npm run start:training
+    ports:
+      - "3000:3000"
+
+  task3-production:
+    build: .
+    command: npm run start:production
+    ports:
+      - "8080:8080"
